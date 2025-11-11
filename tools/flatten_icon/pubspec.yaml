@@ -1,0 +1,7 @@
+name: flatten_icon_tool
+description: Tool to flatten PNG alpha to white background
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  image: ^4.0.15
